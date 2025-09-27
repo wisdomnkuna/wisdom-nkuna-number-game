@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- Meta viewport so the page scales properly on mobile -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2048</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<!-- 
+  HTML Structure:
+  - Header: title (2 0 4 8)
+  - Directions: how to play
+  - Scores: best + current
+  - Game: tile container + end overlay
+  - Controls: restart buttons
+-->
+<header>
+  <div class="container">
+    <h1>
+      <span>2</span><span>0</span><span>4</span><span>8</span>
+    </h1>
+  </div>
+</header>
+
+<div class="container">
+  <!-- Directions block -->
+  <div class="directions">
+    <p><strong>HOW TO PLAY:</strong> Use your arrow keys or swipe to move the tiles. When two tiles slide into each other, they merge into one!</p>
+  </div>
+
+  <!-- Scores block -->
+  <div class="scores">
+    <div class="score-container best-score">
+      best:
+      <div class="score">
+        <div id="bestScore">0</div>
+      </div>
+    </div>
+
+    <div class="score-container">
+      score:
+      <div class="score">
+        <div id="score">0</div>
+        <div class="add" id="add"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Game board and end overlay -->
+  <div class="game">
+    <div id="tile-container" class="tile-container" aria-label="2048 game board"></div>
+
+    <!-- End overlay shown on Game Over -->
+    <div class="end" id="end">
+      Game Over
+      <div class="monkey">🙈</div>
+      <button class="btn not-recommended__item js-restart-btn" id="try-again">Try Again</button>
+    </div>
+  </div>
+
+  <!-- Controls -->
+  <div class="not-recommended">
+    <button class="btn not-recommended__item js-restart-btn" id="restart">Restart Game</button>
+    <span class="not-recommended__annotation"></span>
+  </div>
+
+  <p class="inspired">created by <b>wisdom nkuna</b>.</p>
+</div>
+
+<script src="./script.js"></script>
+</body>
+</html>
